@@ -1,0 +1,22 @@
+Remaining Tasks to Complete Your Personal Portfolio
+====================================================
+
+All dependencies are installed and automated backend + frontend build/endpoint checks have passed. The remaining steps are personalization and interactive browser verification:
+
+1. Interactive Browser Smoke Test
+---------------------------------
+Run `./start.sh` from `/home/sunny/Downloads/3d-neighborhood-ai-portfolio` and open http://localhost:5173:
+- Click all 5 buildings (`home-info`, `projects-hub`, `experience-tower`, `skills-lab`, `contact-hub`) and verify the character walks to each door and enters the interior room.
+- Open at least one station in each room and verify `StationModal` opens and closes with `Esc`.
+- Test `Back to Street`, the interior `EXIT` door, and WASD / Arrow movement.
+- Ask the AI Guide Drone `"Tell me about Project One"` and confirm it walks into `projects-hub` and opens the project modal.
+- Toggle `Reader View` (and optionally test OS `prefers-reduced-motion: reduce`) to verify the 2D semantic view and chat drawer.
+
+2. Replace Dummy Data with Your Real Portfolio
+----------------------------------------------
+- Edit `shared/portfolio.json` (following the guide in `README.md` under "How to Replace Dummy Data with Your Real Portfolio") to replace all placeholder text with your real bio, education, resume link, projects, experience, certifications, publications, skills, and contact links.
+- Keep the 5 fixed building IDs (`home-info`, `projects-hub`, `experience-tower`, `skills-lab`, `contact-hub`) and station ID prefixes intact, then restart the backend.
+
+3. Optional Enhancements
+------------------------
+- Drop a custom rigged `.glb` model at `frontend/public/models/character.glb` (with `Walk` and `Idle` clips) if you want to replace the built-in procedural humanoid.

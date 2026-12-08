@@ -1,0 +1,280 @@
+{
+  "owner": {
+    "name": "PONNAPOOLA HEMANTH",
+    "title": "AI Engineer",
+    "tagline": "Sample Portfolio — Edit shared/portfolio.json to replace this dummy data with your real story.",
+    "location": "Chennai, India",
+    "bio": "This is a placeholder bio in shared/portfolio.json. I build interactive web applications, distributed backend services, and applied AI tools. Replace this paragraph with a 2–4 sentence summary of your own background, focus areas, and what you love building.",
+    "email": "you@example.com",
+    "avatarEmoji": "🚀"
+  },
+  "education": [
+    {
+      "id": "home-education",
+      "institution": "Your University (Sample Institution)",
+      "degree": "B.S. in Computer Science (Placeholder)",
+      "field": "Software Engineering & Artificial Intelligence",
+      "period": "20XX – 20XX",
+      "details": "Placeholder education description covering core coursework in algorithms, distributed systems, computer graphics, and machine learning.",
+      "highlights": [
+        "Sample Honor: Dean's List & Capstone Engineering Award",
+        "Sample Coursework: Operating Systems, Compilers, Deep Learning, WebGL",
+        "Sample Club: Robotics & Open-Source Software Society Lead"
+      ]
+    }
+  ],
+  "resumeSummary": {
+    "id": "home-resume",
+    "headline": "Full-Stack & AI Engineer — Resume Snapshot (Placeholder)",
+    "summary": "Placeholder resume overview highlighting experience across React/TypeScript 3D frontends, Python/FastAPI microservices, and local-first LLM integrations. Update shared/portfolio.json with your actual career highlights and resume link.",
+    "highlights": [
+      "3+ years building full-stack web apps and APIs (Sample Metric)",
+      "Led end-to-end delivery of 4 sample cloud & AI engineering projects",
+      "Published 1 sample technical paper and completed 2 industry certifications"
+    ],
+    "resumeUrl": null
+  },
+  "projects": [
+    {
+      "id": "project-one-campus-navigator",
+      "title": "Project One: 3D Campus Navigator (Sample)",
+      "tagline": "Interactive WebGL wayfinding map with accessible route planning",
+      "description": "Placeholder project one: Built a browser-based 3D campus map using React Three Fiber and pathfinding heuristics so visitors can preview buildings, accessibility ramps, and lecture halls before arriving.",
+      "tech": ["React", "Three.js", "TypeScript", "FastAPI"],
+      "metrics": [
+        { "label": "Sample Active Users", "value": "1,200+" },
+        { "label": "Route Calc Latency", "value": "18 ms" }
+      ],
+      "links": [
+        { "label": "GitHub (Sample)", "url": "https://github.com/your-username/project-one" },
+        { "label": "Live Demo (Sample)", "url": "https://example.com/project-one" }
+      ],
+      "year": "2025",
+      "role": "Lead Developer (Placeholder)"
+    },
+    {
+      "id": "project-two-neural-doc-search",
+      "title": "Project Two: Local Neural Doc Search (Sample)",
+      "tagline": "Privacy-first semantic search engine over local engineering docs",
+      "description": "Placeholder project two: Designed an offline retrieval-augmented search tool powered by local embeddings and FastAPI, allowing engineers to query Markdown specs with strict citation grounding.",
+      "tech": ["Python", "FastAPI", "Ollama", "SQLite"],
+      "metrics": [
+        { "label": "Indexed Docs (Sample)", "value": "4,500" },
+        { "label": "Answer Grounding", "value": "99.1%" }
+      ],
+      "links": [
+        { "label": "GitHub (Sample)", "url": "https://github.com/your-username/project-two" }
+      ],
+      "year": "2024",
+      "role": "Creator & Maintainer (Placeholder)"
+    },
+    {
+      "id": "project-three-edge-telemetry",
+      "title": "Project Three: Edge Telemetry Dashboard (Sample)",
+      "tagline": "Real-time anomaly alerting for IoT sensor fleets",
+      "description": "Placeholder project three: Streamed high-frequency sensor metrics over WebSockets into a lightweight Tailwind dashboard with automated threshold alerts and replayable incident timelines.",
+      "tech": ["TypeScript", "WebSockets", "Docker", "PostgreSQL"],
+      "metrics": [
+        { "label": "Events / Sec (Sample)", "value": "12,000" },
+        { "label": "Alert False Positives", "value": "-42%" }
+      ],
+      "links": [
+        { "label": "GitHub (Sample)", "url": "https://github.com/your-username/project-three" }
+      ],
+      "year": "2024",
+      "role": "Backend & UI Engineer (Placeholder)"
+    },
+    {
+      "id": "project-four-secure-vault-cli",
+      "title": "Project Four: Zero-Trust Env CLI (Sample)",
+      "tagline": "Encrypted local secret manager for developer workflows",
+      "description": "Placeholder project four: Created a cross-platform CLI utility that seals local environment variables using hardware-backed keys and injects them ephemerally into dev processes without writing plaintext .env files.",
+      "tech": ["Go", "Cryptography", "Linux", "CLI"],
+      "metrics": [
+        { "label": "GitHub Stars (Sample)", "value": "340+" },
+        { "label": "Startup Overhead", "value": "< 5 ms" }
+      ],
+      "links": [
+        { "label": "GitHub (Sample)", "url": "https://github.com/your-username/project-four" }
+      ],
+      "year": "2023",
+      "role": "Author (Placeholder)"
+    }
+  ],
+  "experience": [
+    {
+      "id": "exp-sample-studio-engineer",
+      "company": "Your Company One (Placeholder)",
+      "role": "Software Engineer — Full Stack (Sample)",
+      "period": "2024 – Present",
+      "location": "Remote / Your City",
+      "summary": "Placeholder work experience: Architected customer-facing React dashboards and Python APIs with a focus on low-latency rendering and reliable observability.",
+      "achievements": [
+        "Sample achievement: Cut dashboard bundle size by 35% via route-level code splitting.",
+        "Sample achievement: Built deterministic fallback pipelines keeping API uptime at 99.95%."
+      ],
+      "tech": ["React", "TypeScript", "FastAPI", "PostgreSQL"]
+    },
+    {
+      "id": "exp-sample-research-assistant",
+      "company": "Your University AI Lab (Placeholder)",
+      "role": "Undergraduate Research Assistant (Sample)",
+      "period": "2023 – 2024",
+      "location": "Campus Lab (Placeholder)",
+      "summary": "Placeholder research experience: Investigated grounded natural-language interfaces for spatial 3D environments and evaluated small local language models.",
+      "achievements": [
+        "Sample achievement: Evaluated structured JSON reliability across 5 open-weight local models.",
+        "Sample achievement: Co-authored a workshop paper and open-sourced the evaluation harness."
+      ],
+      "tech": ["Python", "PyTorch", "Ollama", "Three.js"]
+    }
+  ],
+  "training": [
+    {
+      "id": "training-sample-systems-bootcamp",
+      "title": "Distributed Systems & Cloud Security Workshop (Sample)",
+      "provider": "Sample Engineering Institute",
+      "period": "2024",
+      "details": "Placeholder training entry covering container hardening, zero-trust API gateways, and structured observability across microservices."
+    }
+  ],
+  "certifications": [
+    {
+      "id": "cert-sample-cloud-architect",
+      "title": "Cloud Solutions Associate (Sample Certification)",
+      "issuer": "Sample Cloud Provider",
+      "year": "2024",
+      "credentialUrl": null
+    },
+    {
+      "id": "cert-sample-security-foundations",
+      "title": "Application Security Foundations (Sample Certification)",
+      "issuer": "Sample Security Academy",
+      "year": "2023",
+      "credentialUrl": null
+    }
+  ],
+  "publications": [
+    {
+      "id": "pub-sample-grounded-3d-guides",
+      "title": "Your Research Paper Title: Grounded AI Guides in Interactive 3D Portfolios (Sample)",
+      "venue": "Sample Systems & HCI Workshop",
+      "year": "2025",
+      "authors": "Your Name (Placeholder), Co-Author (Placeholder)",
+      "abstract": "Placeholder abstract: We present a deterministic validation and fallback architecture that lets lightweight local language models drive interactive 3D web scenes without hallucinating portfolio credentials.",
+      "url": null
+    }
+  ],
+  "skills": [
+    {
+      "id": "skills-programming-languages",
+      "category": "Programming Languages",
+      "items": [
+        { "name": "TypeScript" },
+        { "name": "Python" },
+        { "name": "JavaScript" },
+        { "name": "Go" },
+        { "name": "SQL" }
+      ]
+    },
+    {
+      "id": "skills-frameworks-and-libraries",
+      "category": "Frameworks & Libraries",
+      "items": [
+        { "name": "React 19" },
+        { "name": "Three.js / React Three Fiber" },
+        { "name": "FastAPI" },
+        { "name": "Tailwind CSS" },
+        { "name": "Zustand" }
+      ]
+    },
+    {
+      "id": "skills-security-and-systems",
+      "category": "Security & Systems",
+      "items": [
+        { "name": "Linux Administration" },
+        { "name": "Docker & Containers" },
+        { "name": "REST & CORS Hardening" },
+        { "name": "Networking Fundamentals" },
+        { "name": "Applied Cryptography Basics" }
+      ]
+    },
+    {
+      "id": "skills-ai-and-tooling",
+      "category": "AI & Developer Tooling",
+      "items": [
+        { "name": "OpenAI-Compatible APIs" },
+        { "name": "Ollama Local LLMs" },
+        { "name": "Vite" },
+        { "name": "Git & CI Workflows" }
+      ]
+    }
+  ],
+  "contact": {
+    "links": [
+      {
+        "id": "contact-email",
+        "label": "Email (you@example.com)",
+        "url": "mailto:you@example.com",
+        "kind": "email"
+      },
+      {
+        "id": "contact-github",
+        "label": "GitHub (Sample Profile)",
+        "url": "https://github.com/your-username",
+        "kind": "github"
+      },
+      {
+        "id": "contact-linkedin",
+        "label": "LinkedIn (Sample Profile)",
+        "url": "https://www.linkedin.com/in/your-username",
+        "kind": "linkedin"
+      },
+      {
+        "id": "contact-website",
+        "label": "Personal Website (Placeholder)",
+        "url": "https://example.com",
+        "kind": "website"
+      }
+    ],
+    "formEnabled": true,
+    "availability": "Sample Availability: Open to full-time roles, research collaborations, and freelance engineering (edit in shared/portfolio.json)."
+  },
+  "buildings": [
+    {
+      "id": "home-info",
+      "name": "Home",
+      "subtitle": "Personal Info & Education",
+      "theme": "Residence",
+      "keywords": ["about", "bio", "education", "degree", "school", "university", "resume", "cv", "who", "personal", "background"]
+    },
+    {
+      "id": "projects-hub",
+      "name": "Innovation Lab",
+      "subtitle": "Featured Projects",
+      "theme": "Tech Lab",
+      "keywords": ["project", "projects", "built", "build", "portfolio", "demo", "work", "showcase", "apps"]
+    },
+    {
+      "id": "experience-tower",
+      "name": "Experience Tower",
+      "subtitle": "Work, Research & Certs",
+      "theme": "Corporate Tower",
+      "keywords": ["experience", "career", "job", "jobs", "company", "research", "paper", "publication", "training", "certificate", "certification"]
+    },
+    {
+      "id": "skills-lab",
+      "name": "Skills Lab",
+      "subtitle": "Tech Stack & Systems",
+      "theme": "Cyber Academy",
+      "keywords": ["skill", "skills", "tech", "stack", "language", "languages", "framework", "frameworks", "security", "systems", "tools"]
+    },
+    {
+      "id": "contact-hub",
+      "name": "Post Office",
+      "subtitle": "Contact & Links",
+      "theme": "Post Cafe",
+      "keywords": ["contact", "email", "reach", "hire", "message", "linkedin", "github", "links", "connect"]
+    }
+  ]
+}

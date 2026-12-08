@@ -1,0 +1,35 @@
+Execution Log — 3D Neighborhood AI Portfolio
+================================================
+
+1. Skill & Reference Analysis
+-----------------------------
+- Read and analyzed SKILL.md (`3d-neighborhood-ai-portfolio`) and all four reference specs:
+  * references/architecture.md
+  * references/data-template.md
+  * references/ai-contract.md
+  * references/quality-checklist.md
+- Preserved SKILL.md and references/ intact and built directly inside `/home/sunny/Downloads/3d-neighborhood-ai-portfolio`.
+- Placed the portfolio TypeScript schema at `frontend/src/types/portfolio.ts` and re-exported it from `frontend/src/types.ts` to satisfy both the prompt and architecture.md without duplication.
+
+2. Single Source of Truth Data Layer
+------------------------------------
+- Created `shared/portfolio.json` with clearly labeled placeholder/dummy data (owner, education, resumeSummary, 4 sample projects, experience, training, certifications, publications, 4 skill categories, contact links/form, and 5 fixed buildings).
+- Created `frontend/src/types/portfolio.ts`, `frontend/src/types.ts`, and `frontend/src/data/portfolioData.ts`.
+
+3. Backend & Frontend Implementation
+------------------------------------
+- Implemented `backend/main.py` (`GET /api/health`, `GET /api/portfolio`, `POST /api/chat`, `POST /api/contact`, OpenAI/Ollama client + JSON repair, deterministic `fallback_reply`, and `--selftest`).
+- Fixed a fallback keyword bug caught by `--selftest` where `"What skills do you have?"` matched the `"what ... do"` help check instead of `skills-lab`.
+- Implemented the full React 19 + R3F 9 + Tailwind v4 frontend (`StreetWorld.tsx`, `Buildings.tsx`, `Character.tsx`, `InteriorRoom.tsx`, `AiCompanion.tsx`, `StationModal.tsx`, `Hud.tsx`, `ReaderView.tsx`, `TouchControls.tsx`, `LoadingOverlay.tsx`, `useWorldStore.ts`, `api.ts`, `actions.ts`).
+- Created `start.sh`, `.gitignore`, `README.md` (including `'How to Replace Dummy Data with Your Real Portfolio'`), `execution.txt`, and `incomplete.txt`.
+
+4. Verified Checks
+------------------
+- `shared/portfolio.json` JSON validity and cross-file consistency check (5 buildings, 22 unique stations, matching door coordinates, 0 TODOs) passed.
+- `bash -n start.sh` and `python3 -m py_compile backend/main.py` passed.
+- `frontend`: `npx tsc --noEmit` and `npm run build` (`tsc -b && vite build`) passed cleanly (`dist/assets/index-*.js`, 5.47s).
+- `backend`: `backend/.venv/bin/python backend/main.py --selftest` passed (`6 quick prompts + 22 stations verified`).
+- FastAPI `TestClient` smoke test passed:
+  * `GET /api/health` -> `{'status': 'ok', 'llm': 'up', 'model': 'llama3.2', 'mode': 'llm'}`
+  * `GET /api/portfolio` -> 200 OK
+  * `POST /api/chat` (`"Show me your projects"`) -> `action: "ENTER_BUILDING"`, `buildingId: "projects-hub"`, `stationId: null`.
